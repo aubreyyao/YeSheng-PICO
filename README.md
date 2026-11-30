@@ -4,7 +4,7 @@
 
 ## 下载比赛版
 
-[下载《叶生》比赛版 APK（约 430 MiB）](https://github.com/aubreyyao/YeSheng-PICO/releases/latest/download/YeSheng-PICO.apk)
+[下载《叶生》比赛版 APK（约 428 MiB）](https://github.com/aubreyyao/YeSheng-PICO/releases/latest/download/YeSheng-PICO.apk)
 
 也可以在本仓库首页打开 **Releases**，选择带有 **Latest** 标记的版本，展开 **Assets**，下载扩展名为 `.apk` 的安装包。适用设备为 PICO 4 Ultra，使用手势追踪，可坐姿体验。
 
@@ -22,4 +22,4 @@ adb install -r "YeSheng-PICO.apk"
 
 ## 安装包校验
 
-当前比赛版为 `pico-contest-2`（2026 年 11 月 30 日）。APK 大小为 450,996,264 字节。SHA-256 校验值为 `ce106701fde238b88db99cbb3dee88197ed4fa1783ee4adc38299cac9100ef8c`。
+当前比赛版为 `pico-contest-3`（2026 年 11 月 30 日）。APK 大小为 448,665,640 字节。SHA-256 校验值为 `ab5c84c1d59afb0b8a1cc3c3b0c4c0c89aa3f04471b42deb96090b6acb5caa88`。
