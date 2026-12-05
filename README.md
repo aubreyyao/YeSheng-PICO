@@ -2,7 +2,7 @@
 
 《叶生》取材自蒲松龄《聊斋志异·叶生》。观众用手翻开书册，提起和安放叶生，与纸影人物一同经历六幕故事。
 
-[下载最新版 APK（约 428 MiB）](https://github.com/aubreyyao/YeSheng-PICO/releases/latest/download/YeSheng-PICO.apk)
+[下载最新版 APK（约 427 MiB）](https://github.com/aubreyyao/YeSheng-PICO/releases/latest/download/YeSheng-PICO.apk)
 
 ![书卷阶梯](the-staircase-of-books.jpg)
 
@@ -12,7 +12,7 @@
 
 1. 将 APK 传到头显，通过文件管理器打开安装。也可在已配置 Android 调试的电脑上运行 `adb install -r YeSheng-PICO.apk`。
 2. 在头显应用库打开「叶生·比赛展示」，开启手势追踪。
-3. 按「邀您启卷」进入，依提示开书。光点出现时，捏住叶生，移至发光处并松手。
+3. 用拇指与食指在身前轻捏一下即可启卷，随后可立即松手。叶生在右页显形后，再次捏住并提起他。光点亮起时，将他移至高亮处，看到「松手安放」后松手。
 4. 片尾结束后选择「退出观看」。
 
 ## 主创
@@ -22,8 +22,8 @@
 
 ## 安装包校验
 
-版本：`pico-contest-3`（2026-11-30）  
-大小：448,665,640 字节  
-SHA-256：`ab5c84c1d59afb0b8a1cc3c3b0c4c0c89aa3f04471b42deb96090b6acb5caa88`
+版本：`pico-contest-1.5`（2026-12-05）  
+大小：448,120,872 字节  
+SHA-256：`ec0e38f8b0d1b8f0583ac8e717c61e5033701f50e2f66dc2791ceba0bd687f4e`
 
 作品图像及项目素材版权归创作者所有。
